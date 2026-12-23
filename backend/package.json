@@ -17,6 +17,7 @@
   },
   "homepage": "https://github.com/MarijkeVdE/code-data-JS---My-own-instagram.git git status#readme",
   "dependencies": {
+    "cors": "^2.8.6",
     "express": "^5.3.0"
   }
 }
