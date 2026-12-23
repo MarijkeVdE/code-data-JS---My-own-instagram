@@ -15,5 +15,8 @@
   "bugs": {
     "url": "https://github.com/MarijkeVdE/code-data-JS---My-own-instagram.git git status/issues"
   },
-  "homepage": "https://github.com/MarijkeVdE/code-data-JS---My-own-instagram.git git status#readme"
+  "homepage": "https://github.com/MarijkeVdE/code-data-JS---My-own-instagram.git git status#readme",
+  "dependencies": {
+    "express": "^5.3.0"
+  }
 }
