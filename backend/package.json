@@ -1,0 +1,19 @@
+{
+  "name": "code-data-js---my-own-instagram",
+  "version": "1.0.0",
+  "description": "",
+  "main": "main.js",
+  "scripts": {
+    "test": "start node main.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/MarijkeVdE/code-data-JS---My-own-instagram.git git status.git"
+  },
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/MarijkeVdE/code-data-JS---My-own-instagram.git git status/issues"
+  },
+  "homepage": "https://github.com/MarijkeVdE/code-data-JS---My-own-instagram.git git status#readme"
+}
